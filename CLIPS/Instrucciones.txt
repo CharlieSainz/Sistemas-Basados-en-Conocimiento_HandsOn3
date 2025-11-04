@@ -1,0 +1,28 @@
+SISTEMA BASADO EN CONOCIMIENTO - ESCENARIO "MARKET"
+Autor: Carlos Iván Sainz Torres
+Materia: Sistemas Basados en Conocimiento
+
+DESCRIPCIÓN:
+Este sistema fue desarrollado en CLIPS 6.4.2.
+Analiza conductas de consumo y aplica reglas de negocio
+para ofrecer promociones, descuentos y recomendaciones
+de compra en un entorno de "market".
+
+CÓMO EJECUTAR:
+1. Abrir CLIPS 6.4.2
+2. Escribir el siguiente comando:
+   (batch "C:/CLIPS/market_final.clp")
+3. Observar las promociones y descuentos mostrados.
+
+EJEMPLO DE SALIDA:
+Promoción: 24 meses sin intereses con Banamex al comprar iPhone16.
+Descuento: 15% en fundas y micas por la compra de un smartphone.
+Ana es cliente MAYORISTA. Aplica descuento por volumen.
+Descuento adicional del 5% por pagar con BBVA.
+Oferta: 10% de descuento en MacBook Air con BBVA.
+---- Fin de ejecución del sistema MARKET ----
+
+ARCHIVOS EN EL REPOSITORIO:
+- market_final.clp
+- Instrucciones.txt
+- Evidencia en fotos.pdf
